@@ -133,16 +133,6 @@ Dashboard highlights:
 - Customer demographics.
 - Interactive charts and visualizations.
 
-## 📊 Dashboard Preview
-
-### Dashboard Overview 1
-
-![Dashboard Overview 1](images/dashboard_overview_1.png)
-
-### Dashboard Overview 2
-
-![Dashboard Overview 2](images/dashboard_overview_2.png)
-
 ## 💡 Key Business Insights
 
 The analysis highlighted the following findings:
