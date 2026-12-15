@@ -137,7 +137,7 @@ Dashboard highlights:
 
 ### Dashboard Overview 1
 
-![Dashboard Overview 1](images/dashboard_overview_1.webp)
+![Dashboard Overview 1](dashboard overview.png)
 
 ### Dashboard Overview 2
 
